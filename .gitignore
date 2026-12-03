@@ -1,11 +1,14 @@
 # Python / Virtual Environment
-.venv/
+.venv*/
 __pycache__/
 *.py[cod]
 *$py.class
 
 # MLflow local data
 mlflow.db
+mlflow.db-journal
+mlflow.db-wal
+mlflow.db-shm
 mlruns/
 .mlflow/
 
